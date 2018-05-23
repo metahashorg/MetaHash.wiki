@@ -1,6 +1,6 @@
 * [About MetaHash network](https://github.com/metahashorg/MetaHash/wiki)
 * [MetaHash Wallet](https://github.com/metahashorg/MetaHash/wiki)
-* [Generating a Metahash address](https://github.com/metahashorg/MetaHash/wiki)
+* [Generating a Metahash address](https://github.com/metahashorg/MetaHash/wiki/Generating-a-Metahash-address)
     * [Bash-example](https://github.com/metahashorg/MetaHash/wiki)
     * [Python-example](https://github.com/metahashorg/MetaHash/wiki)
 * [Iconhash for Metahash address](https://github.com/metahashorg/MetaHash/wiki)
