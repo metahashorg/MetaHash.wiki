@@ -1,4 +1,4 @@
-* [About MetaHash network](https://github.com/metahashorg/MetaHash/wiki)
+* [About MetaHash network](https://github.com/metahashorg/MetaHash/wiki/About-MetaHash-network)
 * [MetaHash Wallet](https://github.com/metahashorg/MetaHash/wiki)
 * [Generating a Metahash address](https://github.com/metahashorg/MetaHash/wiki/Generating-a-Metahash-address)
     * [Bash-example](https://github.com/metahashorg/MetaHash/wiki)
