@@ -1,4 +1,4 @@
-![MetaHash](https://github.com/metahashorg/MetaHash/blob/master/Images/logo.png)
+![MetaHash](https://github.com/metahashorg/MetaHash/blob/master/Images/logo_bw.png)
 * [Home](https://github.com/metahashorg/MetaHash/wiki)
 * [About MetaHash network](https://github.com/metahashorg/MetaHash/wiki/About-MetaHash-network)
 * [Generating a Metahash address](https://github.com/metahashorg/MetaHash/wiki/Generating-a-Metahash-address)
