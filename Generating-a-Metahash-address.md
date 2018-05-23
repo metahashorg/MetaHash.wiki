@@ -1,6 +1,6 @@
 # Generating a Metahash address
 
-Address is a user identifier in Metahash network which is required to perform transactions. Each user of the network can have an infinite number of addresses that are stored in their wallet to be used for transactions. 
+**Address** is a user identifier in Metahash network which is required to perform transactions. Each user of the network can have an infinite number of addresses that are stored in their wallet to be used for transactions. 
 
 ## Generating a private key
 
