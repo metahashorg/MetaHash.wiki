@@ -74,3 +74,6 @@ echo -e fb17d569e0672a12ae2f85535b035bdd5011d57e7c0ad5be1e60c5f50945fb91 | xxd -
 ```shell
 0x0084eba56e4d3aaff9ab6e43dada7ad861750fab322f5e349e
 ```
+**For more details about Metahash address generation, please see examples:**
+* [Bash-example](https://github.com/metahashorg/MetaHash/wiki/Bash-example)
+* [Python-example](https://github.com/metahashorg/MetaHash/wiki/Python-example)
