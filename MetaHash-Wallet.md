@@ -62,3 +62,5 @@ Q_INVOKABLE void setCommandLineText(const QString &text);
 Q_INVOKABLE void openWalletPathInStandartExplorer();
 # Открыть каталог с ключами в стандартном explorer-е
 ```
+
+For more information about the required dependencies and build this project, please, see the [repository](https://github.com/metahashorg/wallet_c).
