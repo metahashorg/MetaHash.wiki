@@ -5,6 +5,6 @@
     * [Bash-example](https://github.com/metahashorg/MetaHash/wiki/Address-Bash-example)
     * [Python-example](https://github.com/metahashorg/MetaHash/wiki/Address-Python-example)
 * [Iconhash for Metahash address](https://github.com/metahashorg/MetaHash/wiki/Iconhash-for-Metahash-address)
-    * [Python-iconhash](https://github.com/metahashorg/About-MetaHash-networkMetaHash/wiki/Python-iconhash)
+    * [Python-iconhash](https://github.com/metahashorg/MetaHash/wiki/Python-iconhash)
     * [JavaScript-iconhash](https://github.com/metahashorg/MetaHash/wiki/JavaScript-iconhash)
 * [MetaHash Wallet](https://github.com/metahashorg/MetaHash/wiki/MetaHash-Wallet)
