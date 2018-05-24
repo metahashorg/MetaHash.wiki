@@ -7,4 +7,4 @@
 * [Iconhash for Metahash address](https://github.com/metahashorg/MetaHash/wiki)
     * [Python-example](https://github.com/metahashorg/MetaHash/wiki)
     * [JavaScript-example](https://github.com/metahashorg/MetaHash/wiki)
-* [MetaHash Wallet](https://github.com/metahashorg/MetaHash/wiki)
+* [MetaHash Wallet](https://github.com/metahashorg/MetaHash/wiki/MetaHash-Wallet)
