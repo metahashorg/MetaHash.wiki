@@ -1,6 +1,5 @@
 ![MetaHash](https://github.com/metahashorg/MetaHash/blob/master/Images/logo_new1.png)
 * [Home](https://github.com/metahashorg/MetaHash/wiki)
-* [About MetaHash network](https://github.com/metahashorg/MetaHash/wiki/About-MetaHash-network)
 * [Generating a Metahash address](https://github.com/metahashorg/MetaHash/wiki/Generating-a-Metahash-address)
     * [Bash-example](https://github.com/metahashorg/MetaHash/wiki/Address-Bash-example)
     * [Python-example](https://github.com/metahashorg/MetaHash/wiki/Address-Python-example)
