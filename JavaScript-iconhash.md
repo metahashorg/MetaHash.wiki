@@ -15,4 +15,4 @@ Repository [metahashorg/iconhash_js](https://github.com/metahashorg/iconhash_js)
 </script>
 ```
 
-For more information about the required dependencies and usage of the source code, please, see the [repository](https://github.com/metahashorg/iconhash_js).
+For more information about the required dependencies and usage of the source code, please see the [repository](https://github.com/metahashorg/iconhash_js).
