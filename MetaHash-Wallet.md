@@ -63,4 +63,4 @@ Q_INVOKABLE void openWalletPathInStandartExplorer();
 # Open directory containing keys in standard explorer.
 ```
 
-For more information about the required dependencies and build this project, please, see the [repository](https://github.com/metahashorg/metagate).
+For more information about the required dependencies and build this project, please see the [repository](https://github.com/metahashorg/metagate).
