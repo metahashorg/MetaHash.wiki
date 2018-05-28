@@ -8,4 +8,4 @@ mh_private.pem # private key file
 mh_public.pub # public key file
 mh_address.txt # metahash address file
 ```
-For more information about the required dependencies and usage of the script, please, see the [repository](https://github.com/metahashorg/crypt_example_py).
+For more information about the required dependencies and usage of the script, please see the [repository](https://github.com/metahashorg/crypt_example_py).
