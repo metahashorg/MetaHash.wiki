@@ -7,7 +7,7 @@
 * [Iconhash for Metahash address](https://github.com/metahashorg/MetaHash/wiki/Iconhash-for-Metahash-address)
     * [Python-iconhash](https://github.com/metahashorg/MetaHash/wiki/Python-iconhash)
     * [JavaScript-iconhash](https://github.com/metahashorg/MetaHash/wiki/JavaScript-iconhash)
-* [Blockchain blocks](https://github.com/metahashorg/MetaHash/wiki/MetaHash-Wallet)
+* [Blockchain blocks](https://github.com/metahashorg/MetaHash/wiki/Blockchain-blocks)
 * [Transactions](https://github.com/metahashorg/MetaHash/wiki/Transactions)
 * [MetaHash Wallet](https://github.com/metahashorg/MetaHash/wiki/MetaHash-Wallet)
 * [Metahash fullnode client](https://github.com/metahashorg/MetaHash/wiki/Metahash-fullnode-client)
