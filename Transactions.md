@@ -15,7 +15,7 @@ There are the following transaction status:
 
 Request via `get-tx` method allows to find out the transaction status by transaction hash in the `status` field.  Learn more about [get-tx](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#get-tx) method.
 
-Besides, this request returns `IntStatus`field containing description of transaction type in the number format applicable in the MetaHash network. There are the following transaction types: 
+Besides, this request returns `IntStatus` field containing description of transaction type in the number format applicable in the MetaHash network. There are the following transaction types: 
 
 ## intStatus
 
