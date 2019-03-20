@@ -1,23 +1,23 @@
-Transaction means transferring cryptocurrency between two addresses. Transaction must be confirmed by a digital signature and a public key. Приведенная в данной [статье](https://developers.metahash.org/hc/en-us/articles/360003271694-Creating-transactions) информация поможет вам узнать, как создать транзакцию в сети Metahash.
+Transaction means transferring cryptocurrency between two addresses. Transaction must be confirmed by a digital signature and a public key. This [info](https://developers.metahash.org/hc/en-us/articles/360003271694-Creating-transactions) will get you familiar with how to perform transaction in the MetaHash network. 
 
-У каждой совершённой транзакции в сети MetaHash есть свой статус. 
+Each transaction performed in the MetaHash network has its own status. 
 
-### status
-Существуют следующие статусы транзакции:
+## status
+There are the following transaction status:
 
-**ok** - транзакция завершилась успешно,
+**ok** - transaction has been performed successfully,
 
-**error** - транзакция завершилась с ошибкой,
+**error** - transaction failed with an error,
 
-**pending** -  начальный статус - транзакция находится в обработке,
+**pending** -  the first status: transaction is pending,
 
-**module_not_set** - соответствующий модуль, который может обработать данную транзакцию, данный статус может быть только у транзакций яваскрипта.
+**module_not_set** - appropriate module that can process this transaction, this status is only for JacaScript transactions.
 
-В результате выполнения запроса с методом `get-tx` можно узнать статус транзакции по ее hash-у в поле `status`. Подробнее о методе [get-tx](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#get-tx). 
+Request via `get-tx` method allows to find out the transaction status by transaction hash in the `status` field.  Learn more about [get-tx](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#get-tx) method.
 
-Также в ответе на данный запрос возвращается поле `IntStatus`, которое содержит описания вида данной транзакwии в числовом эквиваленте принятом в сети MetaHash. Таким образом, существуют следующие виды транзакций:
+Besides, this request returns `IntStatus`field containing description of transaction type in the number format applicable in the MetaHash network. There are the following transaction types: 
 
-### intStatus
+## intStatus
 
 **TX_STATE_APPROVE**     = 1;  // block approve transaction
 
