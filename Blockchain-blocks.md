@@ -43,7 +43,7 @@ curl -s -X POST --data '{"id":1, "version":"1.0.0", "method":"get-block-by-numbe
   }
 }
 ```
-Pay attention to the `type` ield in this method’s response, the type of the requested block returns in this field. 
+Pay attention to the `type` field in this method’s response, the type of the requested block returns in this field. 
 
 There are the following block types: **block**, **state**, **forging**. 
 
