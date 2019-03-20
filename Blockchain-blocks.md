@@ -1,6 +1,6 @@
-To achieve the optimal volume of data storage, archiving and blockchain multi-level high-speed validation.
+To achieve the optimal volume of data storage, archiving and blockchain multi-level high-speed validation MetaHash uses 3 types of blocks.
 
-## MetaHash uses 3 types of blocks:
+## MetaHash blocks:
 
 **Genesis block** is a primary block, containing information on the initial release of coins and their distribution.
 
@@ -8,14 +8,14 @@ To achieve the optimal volume of data storage, archiving and blockchain multi-le
 
 **Micro block** is generated every second based on Genesis or State blocks. Micro blocks are validated by a number of nodes that are available to run validation during the cycle, and checked by all validators upon their generation.
 
-## Типы блоков в транзакции MetaHash
+## Block types in MetaHash transaction
 
-Существует несколько методов для запроса информации о блоках в блокчейн. Подробнее о методох можно прочитать по [ссылке](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#get-block-by-number)
-Для описания всех возможных типов блоков используем в качестве примера метод:
+There are several methods to request info about blockchain blocks. Follow the [link](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#get-block-by-number) to find out more about the methods. To describe all possible block types we use the following method as the example: 
+
 ### get-block-by-number
-Данный метод возвращает информацию о блоке по его номеру.
+This method returns info about the block by its number: 
 
-Метод вызывается со следующими параметрами:
+Method is called with the following params:
 
 `number` - block number
 
@@ -43,8 +43,8 @@ curl -s -X POST --data '{"id":1, "version":"1.0.0", "method":"get-block-by-numbe
   }
 }
 ```
-Обратите внимание на поле `type` в ответе данного метода, в данном поле возвращается тип запрашиваемого блока.
+Pay attention to the `type` ield in this method’s response, the type of the requested block returns in this field. 
 
-Существуют следующие типа блоков: **block**, **state**, **forging**. 
+There are the following block types: **block**, **state**, **forging**. 
 
-Подробное описание полей данного запроса/ответа смотрите в [разделе](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#get-block-by-number)
+To find out more about this request/response description of fields see the [page](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#get-block-by-number).
