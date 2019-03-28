@@ -1,13 +1,13 @@
-В сети MetaHash существует метод Supply, позволяющий узнать информацию обо всех монетах сети. Данный метод вернет текущее количество #MHC в обращении, общее число всех выпущенных на сегодня монет, максимально возможное количество монет и другую полезную информацию. 
+There is a Supply method in the MetaHash network that allows to get info about all the coins in the network. This method returns the current number of #MHC that are in circulation, total amount of all coins emitted as of today, the maximum possible amount of coins that can be emitted and other useful info.
 
-Ответ вернутся как JSON вида:
+The response returns as JSON as follows:
 ```shell
 {
-  "circulating_supply": "470676182", // Количество монет в обращении
-  "total_supply": "2863652445", // Количество всех выпущенных монет
-  "total_supply_decimals": "2863652445000000", // Количество всех выпущенных монет в микроединицах
-  "max_supply": "9200000000", // Максимально возможное кол-во монет
-  "decimals": 6, // Количество цифр после запятой
-  "name": "MHC" // Название валюты
+  "circulating_supply": "470676182", // Number of coins in circulation
+  "total_supply": "2863652445", // Number of coins emitted
+  "total_supply_decimals": "2863652445000000", // Number of all coins emitted in micro units
+  "max_supply": "9200000000", // Maximum possible number of coins
+  "decimals": 6, // Number of decimal places
+  "name": "MHC" // Name of the currency
 }
 ```
