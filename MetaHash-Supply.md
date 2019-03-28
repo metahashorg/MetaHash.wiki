@@ -3,11 +3,20 @@ There is a Supply method in the MetaHash network that allows to get info about a
 The response returns as JSON as follows:
 ```shell
 {
-  "circulating_supply": "470676182", // Number of coins in circulation
-  "total_supply": "2863652445", // Number of coins emitted
-  "total_supply_decimals": "2863652445000000", // Number of all coins emitted in micro units
-  "max_supply": "9200000000", // Maximum possible number of coins
-  "decimals": 6, // Number of decimal places
-  "name": "MHC" // Name of the currency
+  "circulating_supply": "470676182",
+  "total_supply": "2863652445",
+  "total_supply_decimals": "2863652445000000",
+  "max_supply": "9200000000",
+  "decimals": 6,
+  "name": "MHC"
 }
+```
+
+```shell
+  circulating_supply - Number of coins in circulation
+  total_supply - Number of all coins emitted
+  total_supply_decimals - Number of all coins emitted in micro units
+  max_supply - Maximum possible number of coins
+  decimals - Number of decimal places
+  name - Name of the currency
 ```
