@@ -4,6 +4,7 @@ The response returns as JSON as follows:
 ```shell
 {
   "circulating_supply": "470676182",
+  "circulating_supply_cmc": "391287347",
   "total_supply": "2863652445",
   "total_supply_decimals": "2863652445000000",
   "max_supply": "9200000000",
@@ -14,6 +15,7 @@ The response returns as JSON as follows:
 
 ```shell
   circulating_supply - Number of coins in circulation
+  circulating_supply_cmc - Number of coins in circulation (by CoinMarketCap)
   total_supply - Number of all coins emitted
   total_supply_decimals - Number of all coins emitted in micro units
   max_supply - Maximum possible number of coins
