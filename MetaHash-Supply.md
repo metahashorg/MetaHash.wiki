@@ -1,8 +1,8 @@
 There is a Supply method in the MetaHash network that allows to get info about all the coins in the network. This method returns the current number of #MHC that are in circulation, total amount of all coins emitted as of today, the maximum possible amount of coins that can be emitted and other useful info.
 
-## Вызов метода
+## Method calling
 
-Для совершения данного запроса (request) необходимо указать в качестве get-параметра `method=supply`
+To request, you need to specify `method=supply` as GET parameter.
 
 The response returns as JSON as follows:
 ```shell
@@ -32,9 +32,9 @@ where
 
 `name` - Name of the currency
 
-## Вызов метода с указанием поля
+## Calling the method specifying the field
 
-Если Вы хотите вернуть значение конкретного поля, то в get-параметрах помимо `method=supply` необходимо указать название данного поля, например:
+If you want to return the value of a specific field, specify not only `method=supply` in GET params but also the name of the `field`, e.g.:
 
 Request:
 ```shell
@@ -45,4 +45,4 @@ Return:
 391287347
 ```
 
-где `391287347` - значение запрашиваемого поля circulating_supply_cmc
+where `391287347` - is the value of the requested field circulating_supply_cmc
