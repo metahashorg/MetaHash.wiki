@@ -1,4 +1,4 @@
-There is a Supply method in the MetaHash network that allows to get info about all the coins in the network. This method returns the current number of #MHC that are in circulation, total amount of all coins emitted as of today, the maximum possible amount of coins that can be emitted and other useful info.
+There is a Supply method in the MetaHash network that allows to get info about all the coins in the network. The method is as follows: [http://app.metahash.io/api/stat/?method=supply](http://app.metahash.io/api/stat/?method=supply). This method returns the current number of #MHC that are in circulation, total amount of all coins emitted as of today, the maximum possible amount of coins that can be emitted and other useful info.
 
 ## Method calling
 
