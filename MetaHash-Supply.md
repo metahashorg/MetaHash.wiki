@@ -4,6 +4,13 @@ There is a Supply method in the MetaHash network that allows to get info about a
 
 To request, you need to specify `method=supply` as GET parameter.
 
+Request:
+```shell
+http://app.metahash.io/api/stat/?method=supply
+```
+
+Return:
+
 The response returns as JSON as follows:
 ```shell
 {
@@ -38,7 +45,7 @@ If you want to return the value of a specific field, specify not only `method=su
 
 Request:
 ```shell
-URL/?method=supply&field=circulating_supply_cmc  
+http://app.metahash.io/api/stat/?method=supply&field=circulating_supply_cmc  
 ```
 Return:
 ```
