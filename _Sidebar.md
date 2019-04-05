@@ -12,4 +12,4 @@
 * [MetaHash Wallet](https://github.com/metahashorg/MetaHash/wiki/MetaHash-Wallet)
 * [Metahash fullnode client](https://github.com/metahashorg/MetaHash/wiki/Metahash-fullnode-client)
 * [MetaHash Supply](https://github.com/metahashorg/MetaHash/wiki/MetaHash-Supply)
-* [Server roles in the MetaHash network](https://github.com/metahashorg/MetaHash/wiki/Server-roles-in-the-MetaHash-network)
+* [Server roles in MetaHash](https://github.com/metahashorg/MetaHash/wiki/Server-roles-in-MetaHash)
