@@ -1,5 +1,3 @@
-# MetaHash Wallet
-
 **MetaGate** is MetaHash wallet. MetaGate is not just another cryptocurrency wallet and browser for decentralized applications. It is a gateway to the decentralized internet which exists in parallel with the usual internet but follows its own rules. It cannot be modified or blocked. 
 
 The wallet supports "light mode" without downloading the entire **Blockchain**. Data comes from different sources of the decentralized network and is checked by the user. Private keys from all Blockchains used will be stored only by the user.
