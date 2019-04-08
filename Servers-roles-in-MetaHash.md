@@ -1,22 +1,23 @@
 ## ProductionNetwork
 
-ProductionNetwork (или, иначе, **net-main**) - основная сеть в MetaHash.
+ProductionNetwork (or **net-main**) is the main network in MetaHash.
 
-Весь цифровой реестр транзакций данной сети можно посмотреть в эксплорере [http://venus.mhscan.com](http://venus.mhscan.com). Для удобства пользователей в эксплорере есть поиск по адресу, по hash-транзакции или по номеру блока в блокчейн.
+The entire digital transaction register can be found in explorer  [http://venus.mhscan.com](http://venus.mhscan.com). For the convenience of users, there is possibility provided in explorer to search by address, hash transaction and block number in blockchain. 
 
-Сеть net-main работают с большим числом различных серверов, выполняющих различные роли: 
-* пир-нода (proxy), 
-* верификатор (verif), 
-* ядро (core)
-* торрент (tor). 
+Net-main network works with a large number of various servers playing different roles: 
 
-В скобках для каждой роли указано условное обозначение принятое в сети.
+* peer node (proxy), 
+* verifier (verif), 
+* core (core)
+* torrent (tor). 
 
-Торрент сервера в MetaHash сети слушают порт 5795. Прокси сервера - порт 9999.
+In brackets you see shorthands for each role accepted in the network. 
 
-## Запросы в net-main сети
+Torrent servers in MetaHash network respond to port 5795. Proxy servers respond to port 9999.
 
-Основные запросы, на которые отвечают торрент сервера сети:
+## Request in net-main network
+
+Torrent servers in the network respond to the main requests as follows:
 * fetch-balance
 * fetch-history
 * get-tx
@@ -27,7 +28,7 @@ ProductionNetwork (или, иначе, **net-main**) - основная сеть
 * get-dump-block-by-hash
 
 
-Основные запросы, на которые отвечают прокси сервера сети:
+Proxy servers in the network respond to the main requests as follows: 
 * mhc_send
 
 
