@@ -29,22 +29,22 @@ Torrent servers in the network respond to the main requests as follows:
 * get-dump-block-by-number
 * get-dump-block-by-hash
 
-Получить информацию как вызывать и использовать данные методы в сети MetaHash можно узнать из наших статей. 
+To find out more about how to call and use these methods in the MetaHash network, check out our articles. 
 
-* Если Вы хотите использовать metahash-fullnode-client, то установите его себе согласно инструкции: [metahash-fullnode-client/wiki/Create-docker-file](https://github.com/metahashorg/metahash-fullnode-client/wiki/Create-docker-file). А затем, можете выполнять все перечисленные методы на основе примеров, описанных в данном разделе: [metahash-fullnode-client/wiki/Usage](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage).
+* If you’d like to use metahash-fullnode-client, install it according to the instruction: [metahash-fullnode-client/wiki/Create-docker-file](https://github.com/metahashorg/metahash-fullnode-client/wiki/Create-docker-file). After that you will be able to perform all the mentioned methods on basis of the examples described here: [metahash-fullnode-client/wiki/Usage](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage).
 
-* Если Вы хотите на прямую обращаться с торрент-серверами, вы можете прочесть статью с некоторыми примерами выполнения перечисленных выше методов: [Operations-with-MetaHash-address](https://developers.metahash.org/hc/en-us/articles/360008382213), и далее выполнять свои методы по аналогичной схеме.
+* If you’d like to work with torrent servers directly, read the following article containing some examples of performing methods mentioned above: [Operations-with-MetaHash-address](https://developers.metahash.org/hc/en-us/articles/360008382213), and then you will be able to perform your methods on a similar basis. .
 
 ## Proxy servers
 
 Proxy servers in the network respond to the main requests as follows: 
 * mhc_send
 
-Общение с прокси-серверами нашей сети также возможно несколькими способами.
+There are several ways to work with the proxy servers of our network.
 
-* Используя metahash-fullnode-client вам необходимо сперва изучить метод: [send-tx](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#send-tx), именно данный метод позволяет отправлять транзакции через нашего клиента (это внутренне именование метода mhc_send внутри клиента).
+* To use metahash-fullnode-client method, you need to get familiar with [send-tx](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage#send-tx) method, it allows to perform transactions via our client (it is the internal name of mhc_send method inside the client).
 
-* Для совершения транзакций на прямую через запросы, пожалуйста внимательно изучите наши статьи: [Creating-transactions](https://developers.metahash.org/hc/en-us/articles/360003271694-Creating-transactions) и [Creating-transactions-with-data-field](https://developers.metahash.org/hc/en-us/articles/360009404794-Creating-transactions-with-data-field).
+* To perform transactions directly via requests, please read the articles: [Creating-transactions](https://developers.metahash.org/hc/en-us/articles/360003271694-Creating-transactions) and [Creating-transactions-with-data-field](https://developers.metahash.org/hc/en-us/articles/360009404794-Creating-transactions-with-data-field).
 
 
 
