@@ -33,7 +33,7 @@ Torrent servers in the network respond to the main requests as follows:
 
 * Если Вы хотите использовать metahash-fullnode-client, то установите его себе согласно инструкции: [metahash-fullnode-client/wiki/Create-docker-file](https://github.com/metahashorg/metahash-fullnode-client/wiki/Create-docker-file). А затем, можете выполнять все перечисленные методы на основе примеров, описанных в данном разделе: [metahash-fullnode-client/wiki/Usage](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage).
 
-* Если Вы хотите на прямую обращаться с торрент-серверами, вы можете прочесть статью с некоторыми примерами выполнения перечисленных выше методов: [Operations-with-MetaHash-address](https://developers.metahash.org/hc/en-us/articles/360008382213-Operations-with-MetaHash-address), и далее выполнять свои методы по аналогичной схеме.
+* Если Вы хотите на прямую обращаться с торрент-серверами, вы можете прочесть статью с некоторыми примерами выполнения перечисленных выше методов: [Operations-with-MetaHash-address](https://developers.metahash.org/hc/en-us/articles/360008382213), и далее выполнять свои методы по аналогичной схеме.
 
 ## Proxy servers
 
