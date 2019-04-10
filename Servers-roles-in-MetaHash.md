@@ -19,7 +19,7 @@ Torrent servers in MetaHash network respond to port 5795. Proxy servers respond 
 
 ## Torrent servers
 
-**Torrent servers** in the network respond to the main requests as follows:
+Torrent servers in the network respond to the main requests as follows:
 * fetch-balance
 * fetch-history
 * get-tx
@@ -37,7 +37,7 @@ Torrent servers in MetaHash network respond to port 5795. Proxy servers respond 
 
 ## Proxy servers
 
-**Proxy servers** in the network respond to the main requests as follows: 
+Proxy servers in the network respond to the main requests as follows: 
 * mhc_send
 
 Общение с прокси-серверами нашей сети также возможно несколькими способами.
