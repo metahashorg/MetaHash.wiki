@@ -51,7 +51,7 @@ There are several ways to work with the proxy servers of our network.
 
 ### getinfo
 
-Метод getinfo позволяет узнать версию прокси-сервера IP-адресс которого передан в запросе, например:
+Getinfo method makes it possible to know the version of proxy server, which IP address is specified in the request, for example:
 
 Request
 
