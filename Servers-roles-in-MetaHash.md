@@ -55,7 +55,7 @@ Getinfo method makes it possible to know the version of proxy server, which IP a
 
 Request
 
-`curl 206.189.13.140:9999 -X POST --data '{"id":1,"method":"getinfo"}'`
+`curl PROXY_IP:PROXY_PORT -X POST --data '{"id":1,"method":"getinfo"}'`
 
 Result
 
