@@ -39,6 +39,9 @@ To find out more about how to call and use these methods in the MetaHash network
 
 Proxy servers in the network respond to the main requests as follows: 
 * mhc_send
+* getinfo
+
+### mhc_send
 
 There are several ways to work with the proxy servers of our network.
 
@@ -46,5 +49,15 @@ There are several ways to work with the proxy servers of our network.
 
 * To perform transactions directly via requests, please read the articles: [Creating-transactions](https://developers.metahash.org/hc/en-us/articles/360003271694-Creating-transactions) and [Creating-transactions-with-data-field](https://developers.metahash.org/hc/en-us/articles/360009404794-Creating-transactions-with-data-field).
 
+### getinfo
 
+Метод getinfo позволяет узнать версию прокси-сервера IP-адресс которого передан в запросе, например:
+
+Request
+
+`curl 206.189.13.140:9999 -X POST --data '{"id":1,"method":"getinfo"}'`
+
+Result
+
+`{“result”:{“version”:“0.2 “},“error”:null}`
 
