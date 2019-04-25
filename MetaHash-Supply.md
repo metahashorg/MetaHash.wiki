@@ -6,7 +6,7 @@ To request, you need to specify `method=supply` as GET parameter.
 
 Request:
 ```shell
-http://app.metahash.io/api/stat/?method=supply
+https://app.metahash.io/api/stat/?method=supply
 ```
 
 Return:
@@ -45,7 +45,7 @@ If you want to return the value of a specific field, specify not only `method=su
 
 Request:
 ```shell
-http://app.metahash.io/api/stat/?method=supply&field=circulating_supply_cmc  
+https://app.metahash.io/api/stat/?method=supply&field=circulating_supply_cmc  
 ```
 Return:
 ```
@@ -53,3 +53,16 @@ Return:
 ```
 
 where `391287347` - is the value of the requested field circulating_supply_cmc
+
+## Calling the method specifying the address
+
+If you want to return the value of a specific address, specify not only `method=supply` in GET params but also the address of the wallet `address`, e.g.:
+
+Request:
+```shell
+https://app.metahash.io/api/stat/?method=supply&address=0x000df8e341ea4911f012e12cba4e13755e3ef2bf91977370a8  
+```
+Return:
+```
+{"address_balance_decimals" : "276000000000000"}
+```
