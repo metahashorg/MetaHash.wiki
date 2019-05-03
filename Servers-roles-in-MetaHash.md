@@ -33,7 +33,17 @@ To find out more about how to call and use these methods in the MetaHash network
 
 * If you’d like to use metahash-fullnode-client, install it according to the instruction: [metahash-fullnode-client/wiki/Create-docker-file](https://github.com/metahashorg/metahash-fullnode-client/wiki/Create-docker-file). After that you will be able to perform all the mentioned methods on basis of the examples described here: [metahash-fullnode-client/wiki/Usage](https://github.com/metahashorg/metahash-fullnode-client/wiki/Usage).
 
-* If you’d like to work with torrent servers directly, read the following article containing some examples of performing methods mentioned above: [Operations-with-MetaHash-address](https://developers.metahash.org/hc/en-us/articles/360008382213), and then you will be able to perform your methods on a similar basis. .
+* If you’d like to work with torrent servers directly, read the following article containing some examples of performing methods mentioned above: [Operations-with-MetaHash-address](https://developers.metahash.org/hc/en-us/articles/360008382213), and then you will be able to perform your methods on a similar basis.
+
+Помимо перечисленных выше методов Вы также всегда можете узнать версию торрента, с которым взаимодействуете, для этого необходимо выполнить запрос к торренту следующего вида:
+
+Request
+
+`http://TORRENT_IP:TORRENT_PORT/status`
+
+Result
+
+`{"result":"ok","version":"0.90","git_hash":"d9e899b53a031e2703cb439caf96f49b85183713"}`
 
 ## Proxy servers
 
