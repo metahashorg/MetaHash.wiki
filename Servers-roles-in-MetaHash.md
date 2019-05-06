@@ -35,7 +35,9 @@ To find out more about how to call and use these methods in the MetaHash network
 
 * If you’d like to work with torrent servers directly, read the following article containing some examples of performing methods mentioned above: [Operations-with-MetaHash-address](https://developers.metahash.org/hc/en-us/articles/360008382213), and then you will be able to perform your methods on a similar basis.
 
-Помимо перечисленных выше методов Вы также всегда можете узнать версию торрента, с которым взаимодействуете, для этого необходимо выполнить запрос к торренту следующего вида:
+### status
+
+Apart from the methods listed above, you can always find out the torrent version you interact with. To do it, perform a request to the torrent as follows:
 
 Request
 
