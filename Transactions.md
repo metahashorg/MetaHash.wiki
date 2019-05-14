@@ -29,5 +29,5 @@ TX_STATE_FORGING_N      = 102;  // node reward forging transaction
 TX_STATE_FORGING_C      = 103;  // coin reward forging transaction
 TX_STATE_FORGING_R      = 104;  // random reward forging transaction
 TX_STATE_STATE          = 200;  // state block transaction
-TX_STATE_TECH_NODE_STAT = 4353; // node statistic 
+TX_STATE_TECH_NODE_STAT = 4353; // node statistic (0x1101)
 ```
