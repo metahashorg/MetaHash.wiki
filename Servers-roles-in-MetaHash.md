@@ -28,6 +28,8 @@ Torrent servers in the network respond to the main requests as follows:
 * get-block-by-hash
 * get-dump-block-by-number
 * get-dump-block-by-hash
+* get-last-txs
+* get-blocks
 
 To find out more about how to call and use these methods in the MetaHash network, check out our articles. 
 
