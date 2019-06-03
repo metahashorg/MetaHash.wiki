@@ -63,8 +63,5 @@ Request:
 https://app.metahash.io/api/stat/?method=supply&address=0x000df8e341ea4911f012e12cba4e13755e3ef2bf91977370a8  
 ```
 Return:
-```json
-{
-  "address_balance_decimals" : "276000000000000"
-}
-```
+
+```276000000000000```
