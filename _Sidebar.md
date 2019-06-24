@@ -9,6 +9,7 @@
     * [JavaScript-iconhash](https://github.com/metahashorg/MetaHash/wiki/JavaScript-iconhash)
 * [Blockchain blocks](https://github.com/metahashorg/MetaHash/wiki/Blockchain-blocks)
 * [Transactions](https://github.com/metahashorg/MetaHash/wiki/Transactions)
+    * [Node Registration](https://github.com/metahashorg/MetaHash/wiki/Node-Registration-transaction)
 * [MetaHash Wallet](https://github.com/metahashorg/MetaHash/wiki/MetaHash-Wallet)
 * [Metahash fullnode client](https://github.com/metahashorg/MetaHash/wiki/Metahash-fullnode-client)
 * [MetaHash Supply](https://github.com/metahashorg/MetaHash/wiki/MetaHash-Supply)
