@@ -16,7 +16,7 @@ New one
 ```JSON
 {
     "jsonrpc": "2.0",
-    "method": "mh-noderegistration",
+    "method": "mhSetNodeRegistration",
     "params": {
         "host": "0.0.0.0",
         "name": "my New Server",
