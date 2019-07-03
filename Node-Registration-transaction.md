@@ -16,7 +16,7 @@ New one
 ```JSON
 {
     "jsonrpc": "2.0",
-    "method": "mhSetNodeRegistration",
+    "method": "mhRegisterNode",
     "params": {
         "host": "0.0.0.0",
         "name": "my New Server",
@@ -31,4 +31,3 @@ Type can be:
 1. `Auto` or blank - auto assign server role
 2. `Proxy` - proxy node only
 3. `InfrastructureTorrent` - for InfrastructureTorrent role only
-
