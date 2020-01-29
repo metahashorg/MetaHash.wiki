@@ -22,7 +22,7 @@ Besides, this request returns `IntStatus` field containing description of transa
 ```
 TX_STATE_APPROVE        = 1;    // block approve transaction
 TX_STATE_ACCEPT         = 20;   // transaction accepted (data & move)
-TX_STATE_WRONG_DATA     = 40;   // transaction not accepted (data method rejected)
+TX_STATE_WRONG_DATA     = 40;   // transaction completed, but data method rejected
 TX_STATE_FORGING        = 100;  // forging transaction
 TX_STATE_FORGING_W      = 101;  // wallet reward forging transaction
 TX_STATE_FORGING_N      = 102;  // node reward forging transaction
