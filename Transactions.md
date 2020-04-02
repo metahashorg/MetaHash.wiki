@@ -22,7 +22,7 @@ Besides, this request returns `IntStatus` field containing description of transa
 TX STATE
 ```
 TX_STATE_APPROVE = 1; // block approve transaction
-TX_STATE_FEE = 2; // комиссия в текущем блоке (помимо размерной)
+TX_STATE_FEE = 2; // fee in the current block (apart from the amount fee)
 TX_STATE_ACCEPT = 20; // transaction accepted (data & move)
 TX_STATE_WRONG_DATA = 40; // transaction completed, but data method rejected
 TX_STATE_FORGING = 100; // forging transaction
@@ -39,11 +39,11 @@ TX_STATE_TECH_NODE_STAT = 0x1101; // node statistic
 
 TX REJECT REASON
 ```
-TX_REJECT_ZERO = 0xff01; // попытка совершить транзакцию с нулевого кошелька
-TX_REJECT_INSUFFICIENT_FEE = 0xff02; // размер комиссии не достаточен для отправки транзакции
-TX_REJECT_INSUFFICIENT_FUNDS = 0xff03; // недостаточно средств на кошельке для осуществления транзакции
-TX_REJECT_INVALID_NONCE = 0xff04; // неверный nonce
-TX_REJECT_INSUFFICIENT_FUNDS_EXT = 0xff05; // недостаточно средств на кошельке для осуществления транзакции (с учетом делегированных средств)
-TX_REJECT_FOUNDER_LIMIT = 0xff06; // превышен доступный лимит на перевод founder-ов
-TX_REJECT_INVALID_WALLET = 0x0404; // неверный формат адреса отправителя или получателя
+TX_REJECT_ZERO = 0xff01; // attempt to perform transaction with zero balance
+TX_REJECT_INSUFFICIENT_FEE = 0xff02; // not enough fee to complete transaction
+TX_REJECT_INSUFFICIENT_FUNDS = 0xff03; // not enough funds to complete transaction
+TX_REJECT_INVALID_NONCE = 0xff04; // invalid nonce
+TX_REJECT_INSUFFICIENT_FUNDS_EXT = 0xff05; // not enough funds to complete transaction (including delegated funds)
+TX_REJECT_FOUNDER_LIMIT = 0xff06; // available limit on transferring founders is exceeded
+TX_REJECT_INVALID_WALLET = 0x0404; // invalid sender or recipient address format
 ```
