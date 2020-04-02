@@ -43,7 +43,7 @@ TX_REJECT_ZERO = 0xff01; // попытка совершить транзакци
 TX_REJECT_INSUFFICIENT_FEE = 0xff02; // размер комиссии не достаточен для отправки транзакции
 TX_REJECT_INSUFFICIENT_FUNDS = 0xff03; // недостаточно средств на кошельке для осуществления транзакции
 TX_REJECT_INVALID_NONCE = 0xff04; // неверный nonce
-TX_REJECT_INSUFFICIENT_FUNDS_EXT = 0xff05; // недостаточно средств на кошельке для осуществления транзакции
+TX_REJECT_INSUFFICIENT_FUNDS_EXT = 0xff05; // недостаточно средств на кошельке для осуществления транзакции (с учетом делегированных средств)
 TX_REJECT_FOUNDER_LIMIT = 0xff06; // превышен доступный лимит на перевод founder-ов
 TX_REJECT_INVALID_WALLET = 0x0404; // неверный формат адреса отправителя или получателя
 ```
