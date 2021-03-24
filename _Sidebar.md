@@ -14,3 +14,5 @@
 * [Metahash fullnode client](https://github.com/metahashorg/MetaHash/wiki/Metahash-fullnode-client)
 * [MetaHash Supply](https://github.com/metahashorg/MetaHash/wiki/MetaHash-Supply)
 * [Servers roles in MetaHash](https://github.com/metahashorg/MetaHash/wiki/Servers-roles-in-MetaHash)
+* [Getting started](https://github.com/metahashorg/MetaHash/wiki/Getting-started)
+    * [Getting-started-with-Metahash-network](https://github.com/metahashorg/MetaHash/wiki/Getting-started-with-Metahash-network)
