@@ -8,8 +8,8 @@ The  key  distinction  of  decentralized  projects  running  on  **open  source 
 
 **The MetaHash network consists of four parts:**
 * TraceChain
-* MetaApps
-* MetaGate
+* MetaHashApps
+* MetaHashGate
 * MetaHashCoin
 
 For more detailed information on the MetaHash network structure visit [https://metahash.org](https://metahash.org/) and read the whitepaper.
